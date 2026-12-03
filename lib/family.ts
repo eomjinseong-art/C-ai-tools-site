@@ -11,6 +11,7 @@ export const FAMILY_SITES: FamilySite[] = [
   { id: "lab", name: "나두 Ai 랩", desc: "새 AI 기능을 직접 써 보는 실험실", href: withUtm("https://nadoo-ai-lab.vercel.app/") },
   { id: "atlas", name: "Ai 툴스 아틀라스", desc: "분야별 AI 도구를 한 장의 지도로", href: withUtm("https://nadoo-ai-autom.vercel.app/") },
   { id: "ebook", name: "나두Ai 전자책모음", desc: "AI 입문자를 위한 전자책", href: withUtm("https://tinalinkeom.vercel.app/ebook") },
+  { id: "traffic", name: "나두 유튜브 신호등", desc: "보기 전에 초록·노랑·빨강으로, AI 요약", href: withUtm("https://nadoo-traffic-car.vercel.app") },
 ];
 
 // Hosts allowed in ad slots: only 나두 family sites (unrelated shopping ads are hidden).
@@ -23,6 +24,11 @@ export const FAMILY_HOSTS = [
   "nadoo-ai-lab.vercel.app",
   "nadoo-ai-autom.vercel.app",
   "tinalinkeom.vercel.app",
+  "nadoo-traffic-car.vercel.app",
+  "nadoo-traffic-ai.vercel.app",
+  "nadoo-traffic-realestate.vercel.app",
+  "nadoo-traffic-coin.vercel.app",
+  "nadoo-traffic-it.vercel.app",
 ];
 
 export function isFamilyUrl(url: string): boolean {
